@@ -19,7 +19,9 @@ Made by [Narezany](https://github.com/narezy).
 
 ## Download
 
-APK: see the [Releases](../../releases) page.
+Latest APK: [ClickThisBomb-1.0.apk](https://github.com/maksmakstiktok-vibecoder/Click-This-Bomb/releases/latest)
+
+Package: `com.margycode.myapp` · Android 5.0+ · no ads, no network.
 
 ## Build
 
