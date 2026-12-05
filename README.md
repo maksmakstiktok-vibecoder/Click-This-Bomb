@@ -2,7 +2,7 @@
 
 A small Android clicker game. Tap the bombs, fill the counter, survive all three levels.
 
-Made by [Narezany](https://github.com/narezy).
+Made by **PTMan**.
 
 ## What's inside
 
@@ -14,7 +14,6 @@ Made by [Narezany](https://github.com/narezy).
   A 60 s timer runs at the bottom: let it reach zero and you win.
 - **Bombs** — 3 on screen at a time, 5-frame animation, fade out instead of popping away.
 - **Settings** — cutscenes on/off, language English / Ukrainian.
-- **Cheat codes** — tap the bomb in the logo, type `cufx1`, `cufx2` or `cufx3` to jump straight to that level.
 - All text, Ukrainian included, is drawn with the bundled `zero-cool` font.
 
 ## Download
